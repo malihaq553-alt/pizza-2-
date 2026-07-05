@@ -1,0 +1,95 @@
+<html>
+    <head>
+        <title>pizza shop</title>
+     <link rel="stylesheet" href="styling.css">
+    </head>
+    <body>
+        <Div class="Topnav">
+            
+ <a class="active" href="#home">Home</a>
+ <a href="index 2 .html">
+  <a href="#menu">Menu</a>
+  </a>
+    <a href="#location">location</a>
+    <a href="Index3 .html">
+     <a href="#deals">deals</a>
+     </a>
+      <a href="#order">order</a>
+        </Div>
+        <div class="heading">
+            <h1>welcome to the pizza shop</h1>
+            <p>Welcome to Super Fast Food—where incredible flavor meets lightning speed! We are thrilled to have you here. Our mission is simple: to serve up fresh, mouth-watering favorites made from high-quality ingredients, crafted exactly how you like them and delivered in record time. Whether you are swinging by for a quick lunch break, ordering a family feast, or satisfying those late-night cravings, we’ve got you covered. Dive into our menu, find your next favorite bite, and experience fast food.</p>
+        </div>
+        <div class="slider">
+            <img class="Myslides" src="download (1).jfif">
+             <img class="Myslides" src="download (2).jfif">
+        </div>
+        <script>
+            var Myindex=0;
+            Carousel();
+            function Carousel(){
+                var i;
+                var x=document.getElementsByClassName("Myslides");
+                for (i = 0; i < x.length; i++){
+                x [i] .style.display = "none" ;
+            }
+            Myindex++
+            if (Myindex >x.length){
+                Myindex = 1; }
+            x [Myindex-1].style.display="block";
+            setTimeout(Carousel,3000)
+            }
+        </script>
+       <main class="maincontent">
+        <h2 class="sectiontitle">Our chefs special</h2>
+        <div class="pizzagrid">
+            <div class="pizzacard">
+          <div class="imageplaceholder">
+            <img src="pizza 1.jfif">
+          </div>
+          <h3>pepperoni pizza</h3>
+          <p>fresh ingredients,hygenic,fresh pepperoni and our special cheese</p>
+          <div class="pizzafooter">
+            <span class="price">Rs.1259</span>
+            <button class="orderbutton">Add to cart</button>
+
+          </div>
+            </div>
+            <div class="pizzacard">
+                <div class="imageplaceholder">
+            <img src="pizza 2.jfif">
+          </div>
+          <h3>chicken tikka pizza</h3>
+          <p>fresh chicken,spicy onion and our special cheese</p>
+          <div class="pizzafooter">
+            <span class="price">Rs.1139</span>
+            <button class="orderbutton">Add to cart</button>
+          </div>
+            </div>
+            <div class="pizzacard">
+                <div class="imageplaceholder">
+            <img src="pizza 3.jfif">
+          </div>
+          <h3>malai boti pizza</h3>
+          <p>fresh chicken and our special cheese</p>
+          <div class="pizzafooter">
+            <span class="price">Rs.1089</span>
+            <button class="orderbutton">Add to cart</button>
+          </div>
+            </div>
+        </div>
+              <section class="promobanner">
+                <h3>weekend night SPECIAL!!!</h3>
+                <p>1x Regular Tikka Pizza
+
+1x Regular Malai Boti Pizza
+
+1x 1.5 Litre Cold Drink
+
+ Cost: ~Rs. 1,200</p>
+ <a href="#" class="promobutton">Claim deal now</a>
+              </section>
+       </main>
+           <footer>@ copy right reversed by umer</footer>
+    </body>
+</html>
